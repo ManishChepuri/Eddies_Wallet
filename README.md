@@ -21,7 +21,8 @@ No quantitative success targets or formal learning assessment have been agreed.
 
 ## MVP environment and boundaries
 
-- Use Swift and SwiftUI on the laptop's latest available iPhone and iPad simulators, with the parent on iPhone and child on iPad.
+- Use Swift and SwiftUI on the laptop's latest available iPhone and iPad simulators.
+  The planned test setup pairs a parent on the iPhone simulator with a child on the iPad simulator, but this is not a restriction on which role may use which device.
 - Use local Supabase on the laptop and synthetic, resettable data, with no real child details.
 - Support one parent account and multiple associated child accounts, with separate sign-ins and role-scoped access.
 - The parent signs in with email and creates child accounts; children sign in with username and password.
