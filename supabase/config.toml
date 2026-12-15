@@ -1,0 +1,43 @@
+# Local-only Supabase CLI project. See DEVELOPMENT.md before starting another checkout.
+project_id = "eddies-wallet-local"
+
+[api]
+enabled = true
+port = 55421
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 55422
+shadow_port = 55420
+major_version = 17
+
+[db.pooler]
+enabled = false
+port = 55429
+
+[db.migrations]
+enabled = true
+schema_paths = []
+
+[db.seed]
+enabled = true
+sql_paths = []
+
+[studio]
+enabled = true
+port = 55423
+api_url = "http://127.0.0.1"
+
+[local_smtp]
+enabled = true
+port = 55424
+
+[edge_runtime]
+enabled = true
+inspector_port = 55428
+
+[analytics]
+enabled = true
+port = 55427
