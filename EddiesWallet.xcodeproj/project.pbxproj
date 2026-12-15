@@ -1,0 +1,493 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20DE8B2E92E6D50307EEAC75 /* WalletUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB294EFDF97FF564F760284 /* WalletUITests.swift */; };
+		2EC4746AF18218DC92503216 /* WalletStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138A73D067B2D5276E4115FE /* WalletStore.swift */; };
+		49998574D11B2B456538A190 /* EddiesWalletApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0315598C1616DFDF6697FD78 /* EddiesWalletApp.swift */; };
+		B4C77B9254222131D8D92C26 /* WalletStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DAF2BAD77AB27779B66D967 /* WalletStoreTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5C7E1BE31B89C54445740C01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 464B03922AB3D4DE4808CCD2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E5B009B99018A763C9E5D10;
+			remoteInfo = EddiesWallet;
+		};
+		91B3DB2B4F0D048377DD18E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 464B03922AB3D4DE4808CCD2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E5B009B99018A763C9E5D10;
+			remoteInfo = EddiesWallet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0315598C1616DFDF6697FD78 /* EddiesWalletApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EddiesWalletApp.swift; sourceTree = "<group>"; };
+		138A73D067B2D5276E4115FE /* WalletStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletStore.swift; sourceTree = "<group>"; };
+		5E6CF9EEDA118E65F52620F3 /* EddiesWalletUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EddiesWalletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		67E2C78B73B2F79EC1A65CEE /* EddiesWalletTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EddiesWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B8F3596A18001A440030C3C /* EddiesWallet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EddiesWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DAF2BAD77AB27779B66D967 /* WalletStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletStoreTests.swift; sourceTree = "<group>"; };
+		9DB294EFDF97FF564F760284 /* WalletUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		29B20686B8F1452709947084 /* EddiesWalletTests */ = {
+			isa = PBXGroup;
+			children = (
+				9DAF2BAD77AB27779B66D967 /* WalletStoreTests.swift */,
+			);
+			path = EddiesWalletTests;
+			sourceTree = "<group>";
+		};
+		331BBEC021CD5C0B4753FE70 = {
+			isa = PBXGroup;
+			children = (
+				DC52525BCB88EAF2EECF85F9 /* EddiesWallet */,
+				29B20686B8F1452709947084 /* EddiesWalletTests */,
+				A0E2BA28DFD215BF6027E52D /* EddiesWalletUITests */,
+				979D24D5D06F34FF98506FA4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		979D24D5D06F34FF98506FA4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B8F3596A18001A440030C3C /* EddiesWallet.app */,
+				67E2C78B73B2F79EC1A65CEE /* EddiesWalletTests.xctest */,
+				5E6CF9EEDA118E65F52620F3 /* EddiesWalletUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A0E2BA28DFD215BF6027E52D /* EddiesWalletUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9DB294EFDF97FF564F760284 /* WalletUITests.swift */,
+			);
+			path = EddiesWalletUITests;
+			sourceTree = "<group>";
+		};
+		DC52525BCB88EAF2EECF85F9 /* EddiesWallet */ = {
+			isa = PBXGroup;
+			children = (
+				0315598C1616DFDF6697FD78 /* EddiesWalletApp.swift */,
+				138A73D067B2D5276E4115FE /* WalletStore.swift */,
+			);
+			path = EddiesWallet;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3E5B009B99018A763C9E5D10 /* EddiesWallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5D7B008EB3E31CF3A78FE328 /* Build configuration list for PBXNativeTarget "EddiesWallet" */;
+			buildPhases = (
+				9B50F453D8A5BED75DBF6931 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EddiesWallet;
+			packageProductDependencies = (
+			);
+			productName = EddiesWallet;
+			productReference = 6B8F3596A18001A440030C3C /* EddiesWallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E4AC92E93E62C803ECC25265 /* EddiesWalletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B34D98BCEE28A63AD368FBC5 /* Build configuration list for PBXNativeTarget "EddiesWalletTests" */;
+			buildPhases = (
+				3E51007C3AB35419B1DEAD3D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F16BDFCB84D733A994ABBCF2 /* PBXTargetDependency */,
+			);
+			name = EddiesWalletTests;
+			packageProductDependencies = (
+			);
+			productName = EddiesWalletTests;
+			productReference = 67E2C78B73B2F79EC1A65CEE /* EddiesWalletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E5511DC46533D8BF76B1DFB3 /* EddiesWalletUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E9BAD3DA3ADB79016455CB6 /* Build configuration list for PBXNativeTarget "EddiesWalletUITests" */;
+			buildPhases = (
+				8D1264BB4D118CA3741DAAD6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				32EBDCB3AE6285F4B8D339EA /* PBXTargetDependency */,
+			);
+			name = EddiesWalletUITests;
+			packageProductDependencies = (
+			);
+			productName = EddiesWalletUITests;
+			productReference = 5E6CF9EEDA118E65F52620F3 /* EddiesWalletUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		464B03922AB3D4DE4808CCD2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E5511DC46533D8BF76B1DFB3 = {
+						TestTargetID = 3E5B009B99018A763C9E5D10;
+					};
+				};
+			};
+			buildConfigurationList = 1245041FC47AC642DF0E604F /* Build configuration list for PBXProject "EddiesWallet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 331BBEC021CD5C0B4753FE70;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 979D24D5D06F34FF98506FA4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3E5B009B99018A763C9E5D10 /* EddiesWallet */,
+				E4AC92E93E62C803ECC25265 /* EddiesWalletTests */,
+				E5511DC46533D8BF76B1DFB3 /* EddiesWalletUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E51007C3AB35419B1DEAD3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4C77B9254222131D8D92C26 /* WalletStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D1264BB4D118CA3741DAAD6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20DE8B2E92E6D50307EEAC75 /* WalletUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9B50F453D8A5BED75DBF6931 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49998574D11B2B456538A190 /* EddiesWalletApp.swift in Sources */,
+				2EC4746AF18218DC92503216 /* WalletStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		32EBDCB3AE6285F4B8D339EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E5B009B99018A763C9E5D10 /* EddiesWallet */;
+			targetProxy = 91B3DB2B4F0D048377DD18E7 /* PBXContainerItemProxy */;
+		};
+		F16BDFCB84D733A994ABBCF2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E5B009B99018A763C9E5D10 /* EddiesWallet */;
+			targetProxy = 5C7E1BE31B89C54445740C01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		248DFFD99A82D037161C72DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.eddieswallet.EddiesWalletTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EddiesWallet.app/EddiesWallet";
+			};
+			name = Release;
+		};
+		2E6C8BB4EB979D267C7E025D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.eddieswallet.EddiesWalletUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = EddiesWallet;
+			};
+			name = Release;
+		};
+		829F5CA7293DBA1B6A722726 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Eddie's Wallet";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.eddieswallet.EddiesWallet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9A14014AA1CD743AC303E5C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9BB14B0F267DFFF244FD4C59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A22BDBF99B99558B96EF08A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Eddie's Wallet";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.eddieswallet.EddiesWallet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D52EEDE1CA8B4577A7B1A66F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.eddieswallet.EddiesWalletUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = EddiesWallet;
+			};
+			name = Debug;
+		};
+		FD34122856EF609AF5658B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.eddieswallet.EddiesWalletTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EddiesWallet.app/EddiesWallet";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1245041FC47AC642DF0E604F /* Build configuration list for PBXProject "EddiesWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BB14B0F267DFFF244FD4C59 /* Debug */,
+				9A14014AA1CD743AC303E5C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5D7B008EB3E31CF3A78FE328 /* Build configuration list for PBXNativeTarget "EddiesWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				829F5CA7293DBA1B6A722726 /* Debug */,
+				A22BDBF99B99558B96EF08A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8E9BAD3DA3ADB79016455CB6 /* Build configuration list for PBXNativeTarget "EddiesWalletUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D52EEDE1CA8B4577A7B1A66F /* Debug */,
+				2E6C8BB4EB979D267C7E025D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B34D98BCEE28A63AD368FBC5 /* Build configuration list for PBXNativeTarget "EddiesWalletTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD34122856EF609AF5658B84 /* Debug */,
+				248DFFD99A82D037161C72DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 464B03922AB3D4DE4808CCD2 /* Project object */;
+}

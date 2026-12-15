@@ -6,8 +6,9 @@ Eddie's Wallet is a toy project for learning better ways to code with AI, maximi
 Its proposed product is a fictional-money family wallet that helps a child learn about saving, borrowing and other money concepts through a parent-guided experience.
 It is a learning simulation, not a bank, payment service or record of real money owed.
 
-This document captures the confirmed shared understanding for a future local simulator MVP.
-It is a product specification, not evidence that an app or backend exists, and does not authorize backend implementation, polished frontend design, deployment or production launch as part of this documentation task.
+This document captures the confirmed shared understanding for a local simulator MVP.
+It is a product specification, not evidence that the backend or complete MVP exists.
+A separate SwiftUI demo uses synthetic in-memory data; see `IOS_DEMO.md` for its scope and limitations.
 Earlier research and wireframes are context, not requirements where they conflict with the later confirmed interview.
 
 ## Outcomes and users
