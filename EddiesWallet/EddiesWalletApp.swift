@@ -99,7 +99,13 @@ private struct EntryView: View {
                     TextField(kind == "Grown-up" ? "Email" : "Username", text: $user).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder).accessibilityIdentifier("username")
                     SecureField("Password", text: $password).textFieldStyle(.roundedBorder).accessibilityIdentifier("password")
                     if error { Notice(text: "Those details don't match a demo account. Try again.") }
-                    Button("Sign in") { error = !(kind == "Grown-up" ? store.signInParent(email: user, password: password) : store.signInChild(username: user, password: password)) }.buttonStyle(Sticker(color: kind == "Kid" ? Palette.coin : Palette.primary, text: kind == "Kid" ? Palette.onCoin : Palette.onPrimary)).accessibilityIdentifier("sign-in")
+                    Button("Sign in") {
+                        let email = user, secret = password
+                        // Clear the form before the role switch removes it, so iOS does not offer to save these synthetic demo credentials.
+                        user = ""; password = ""
+                        error = !(kind == "Grown-up" ? store.signInParent(email: email, password: secret) : store.signInChild(username: email, password: secret))
+                        if error { user = email; password = secret }
+                    }.buttonStyle(Sticker(color: kind == "Kid" ? Palette.coin : Palette.primary, text: kind == "Kid" ? Palette.onCoin : Palette.onPrimary)).accessibilityIdentifier("sign-in")
                     if kind == "Kid" { Notice(text: "Forgot your password? Ask your grown-up. Password recovery is not available in this demo.") }
                     Button("Back") { self.kind = nil; user = ""; password = ""; error = false }
                 } else {
