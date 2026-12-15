@@ -104,6 +104,7 @@ The sketches are reference material, not approved visual design or a functioning
 Their layout, sample names, amounts, dates, terms and navigation labels are illustrative.
 Where the sketches or old flows conflict with the requirements above, **the confirmed requirements win**.
 The earlier work was intentionally grayscale and did not establish a brand, color palette, typography or production design system.
+A later design system for iPhone and iPad, covering tokens, components and content guidance, is archived at the repository root as `Eddie's Wallet.zip`; its own `README.md` is the entry point.
 
 ### Design context and screen inventory
 
