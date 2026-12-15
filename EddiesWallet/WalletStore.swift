@@ -5,7 +5,7 @@ import SwiftUI
 enum DemoRole: Equatable { case parent, child(UUID) }
 struct Goal: Identifiable { let id = UUID(); var name: String; var target: Int; var saved = 0 }
 struct Chore: Identifiable { let id = UUID(); var name: String; var reward: Int; var done = false }
-struct Loan: Identifiable { let id = UUID(); var principal: Int; var remaining: Int; var rate: String }
+struct Loan: Identifiable { let id = UUID(); var principal: Int; var remaining: Int; var rate: Int }
 struct Activity: Identifiable { let id = UUID(); var text: String; var amount: Int? }
 struct Child: Identifiable {
     let id = UUID()
@@ -97,10 +97,10 @@ enum DemoError: LocalizedError {
         children[i].balance += goal.saved
         children[i].activity.insert(Activity(text: "Removed \(goal.name); returned to wallet", amount: goal.saved), at: 0)
     }
-    func assignLoan(_ id: UUID, amount: Int, rate: String) throws {
+    func assignLoan(_ id: UUID, amount: Int, rate: Int) throws {
         let i = try index(id, parent: true)
         guard amount > 0 else { throw DemoError.invalidAmount }
-        guard let numericRate = Decimal(string: rate), numericRate >= 0 else { throw DemoError.invalidInput }
+        guard rate >= 0 else { throw DemoError.invalidInput }
         guard !children[i].loans.contains(where: { $0.remaining > 0 }) else { throw DemoError.activeLoan }
         children[i].balance += amount
         children[i].loans.append(Loan(principal: amount, remaining: amount, rate: rate))
@@ -134,11 +134,25 @@ func dollars(_ cents: Int) -> String {
     let magnitude = abs(cents)
     return "\(cents < 0 ? "−" : "")$\(magnitude / 100).\(String(format: "%02d", magnitude % 100))"
 }
-func cents(_ string: String) -> Int? {
-    guard let value = Decimal(string: string, locale: Locale(identifier: "en_US_POSIX")), value >= 0 else { return nil }
-    let scaled = value * 100
-    var rounded = Decimal(); var source = scaled
-    NSDecimalRound(&rounded, &source, 0, .plain)
-    guard rounded == scaled, rounded <= 100_000_000 else { return nil }
-    return NSDecimalNumber(decimal: rounded).intValue
+func percent(_ hundredths: Int) -> String {
+    "\(hundredths / 100).\(String(format: "%02d", hundredths % 100))%"
+}
+private func decimalSeparators(_ locale: Locale) -> [Character] {
+    ["."] + (locale.decimalSeparator.flatMap { $0.count == 1 ? [Character($0)] : nil } ?? [])
+}
+func hundredths(_ text: String, locale: Locale = .current) -> Int? {
+    let parts = text.split(omittingEmptySubsequences: false, whereSeparator: decimalSeparators(locale).contains)
+    guard parts.count <= 2 else { return nil }
+    let whole = parts[0], fraction = parts.count == 2 ? parts[1] : ""
+    guard whole.count + fraction.count > 0, whole.count <= 9, fraction.count <= 2 else { return nil }
+    var value = 0
+    for character in whole + fraction + String(repeating: "0", count: 2 - fraction.count) {
+        guard character.unicodeScalars.count == 1, character.unicodeScalars.first?.properties.numericType == .decimal,
+              let digit = character.wholeNumberValue else { return nil }
+        value = value * 10 + digit
+    }
+    return value <= 100_000_000 ? value : nil
+}
+func amountText(_ hundredths: Int, locale: Locale = .current) -> String {
+    "\(hundredths / 100)\(decimalSeparators(locale).last ?? ".")\(String(format: "%02d", hundredths % 100))"
 }

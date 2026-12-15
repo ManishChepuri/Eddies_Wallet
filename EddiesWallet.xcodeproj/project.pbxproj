@@ -7,10 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		02E968302A7811E770A95B7C /* Fredoka.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 726060EAAA40798A54FF6619 /* Fredoka.ttf */; };
+		1DA860BD0F48FB74A76AA671 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD3A9FFAC69FF8B5405D6002 /* Theme.swift */; };
 		20DE8B2E92E6D50307EEAC75 /* WalletUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB294EFDF97FF564F760284 /* WalletUITests.swift */; };
 		2EC4746AF18218DC92503216 /* WalletStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138A73D067B2D5276E4115FE /* WalletStore.swift */; };
 		49998574D11B2B456538A190 /* EddiesWalletApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0315598C1616DFDF6697FD78 /* EddiesWalletApp.swift */; };
+		644A155C873421347C007319 /* Nunito.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 332A074AE06317F4AF7830CA /* Nunito.ttf */; };
+		7C5B2BA35948E7F23977E807 /* Nunito-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = C950C7960D117D1CF5AF8DBC /* Nunito-OFL.txt */; };
 		B4C77B9254222131D8D92C26 /* WalletStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DAF2BAD77AB27779B66D967 /* WalletStoreTests.swift */; };
+		BAD6E44766F2F269CF2F719E /* Fredoka-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = A77C76F39E7E95131CEA437C /* Fredoka-OFL.txt */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,11 +38,16 @@
 /* Begin PBXFileReference section */
 		0315598C1616DFDF6697FD78 /* EddiesWalletApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EddiesWalletApp.swift; sourceTree = "<group>"; };
 		138A73D067B2D5276E4115FE /* WalletStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletStore.swift; sourceTree = "<group>"; };
+		332A074AE06317F4AF7830CA /* Nunito.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Nunito.ttf; sourceTree = "<group>"; };
 		5E6CF9EEDA118E65F52620F3 /* EddiesWalletUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EddiesWalletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		67E2C78B73B2F79EC1A65CEE /* EddiesWalletTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EddiesWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6B8F3596A18001A440030C3C /* EddiesWallet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EddiesWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		726060EAAA40798A54FF6619 /* Fredoka.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fredoka.ttf; sourceTree = "<group>"; };
 		9DAF2BAD77AB27779B66D967 /* WalletStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletStoreTests.swift; sourceTree = "<group>"; };
 		9DB294EFDF97FF564F760284 /* WalletUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletUITests.swift; sourceTree = "<group>"; };
+		A77C76F39E7E95131CEA437C /* Fredoka-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fredoka-OFL.txt"; sourceTree = "<group>"; };
+		BD3A9FFAC69FF8B5405D6002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C950C7960D117D1CF5AF8DBC /* Nunito-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Nunito-OFL.txt"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -77,11 +87,24 @@
 			path = EddiesWalletUITests;
 			sourceTree = "<group>";
 		};
+		AB9C6A53A9086105E01C92A7 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				A77C76F39E7E95131CEA437C /* Fredoka-OFL.txt */,
+				726060EAAA40798A54FF6619 /* Fredoka.ttf */,
+				C950C7960D117D1CF5AF8DBC /* Nunito-OFL.txt */,
+				332A074AE06317F4AF7830CA /* Nunito.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
 		DC52525BCB88EAF2EECF85F9 /* EddiesWallet */ = {
 			isa = PBXGroup;
 			children = (
 				0315598C1616DFDF6697FD78 /* EddiesWalletApp.swift */,
+				BD3A9FFAC69FF8B5405D6002 /* Theme.swift */,
 				138A73D067B2D5276E4115FE /* WalletStore.swift */,
+				AB9C6A53A9086105E01C92A7 /* Fonts */,
 			);
 			path = EddiesWallet;
 			sourceTree = "<group>";
@@ -94,6 +117,7 @@
 			buildConfigurationList = 5D7B008EB3E31CF3A78FE328 /* Build configuration list for PBXNativeTarget "EddiesWallet" */;
 			buildPhases = (
 				9B50F453D8A5BED75DBF6931 /* Sources */,
+				8E3594618EA194A89AF35B1C /* Resources */,
 			);
 			buildRules = (
 			);
@@ -177,6 +201,20 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		8E3594618EA194A89AF35B1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BAD6E44766F2F269CF2F719E /* Fredoka-OFL.txt in Resources */,
+				02E968302A7811E770A95B7C /* Fredoka.ttf in Resources */,
+				7C5B2BA35948E7F23977E807 /* Nunito-OFL.txt in Resources */,
+				644A155C873421347C007319 /* Nunito.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		3E51007C3AB35419B1DEAD3D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -199,6 +237,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				49998574D11B2B456538A190 /* EddiesWalletApp.swift in Sources */,
+				1DA860BD0F48FB74A76AA671 /* Theme.swift in Sources */,
 				2EC4746AF18218DC92503216 /* WalletStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
